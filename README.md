@@ -22,7 +22,7 @@ Projeto para preservar histórias de vida, memórias e relações familiares. Es
 
 - **Tecnologias:** Angular, TypeScript, C#, ASP.NET Core 10 e MySQL 8.
 - **O que explorar:** modelo relacional documentado, SQL manual, integridade referencial e testes com dados fictícios.
-- **Estado:** duas tabelas implementadas e 24 testes de integridade validados. Autenticação, árvore familiar e gestão de memórias ainda estão por desenvolver.
+- **Estado:** quatro tabelas implementadas e 59 testes de integridade validados. Autenticação, árvore familiar e gestão de memórias ainda estão por desenvolver.
 
 [Ver código e evolução](https://github.com/Ndngarcez/AfterLife) · [Modelo de dados](https://github.com/Ndngarcez/AfterLife/blob/main/docs/DATA_MODEL.md) · [Primeira etapa SQL](https://github.com/Ndngarcez/AfterLife/blob/main/docs/SQL_LESSON_01.md)
 
